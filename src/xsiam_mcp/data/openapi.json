@@ -10132,7 +10132,7 @@
                     "description": "A dictionary containing the API request fields.",
                     "properties": {
                       "group_action_id": {
-                        "type": "string",
+                        "type": "integer",
                         "description": "The action ID of the **Retrieve File** API response."
                       }
                     }
